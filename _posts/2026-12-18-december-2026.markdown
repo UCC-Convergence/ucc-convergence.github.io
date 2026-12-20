@@ -3,7 +3,7 @@ layout: issue
 title:  "Overclocking"
 date:   2026-12-18 12:00:00 -0400
 categories: article
-file: "2026-12-Overclocking (Final).pdf"
+file: "2026-12-Overclocking.pdf"
 preview: "2026-12-Overclocking.png"
 ---
 
